@@ -1,0 +1,16 @@
+{
+  "username": "Jugador",
+  "user_uuid": "e3b74ba8-f059-3c5e-92c9-e84f10defbf6",
+  "auto_ram": true,
+  "ram_mb": 4608,
+  "minecraft_dir": "C:\\Users\\Admin\\AppData\\Roaming\\.minecraft",
+  "last_version": "1.20.4",
+  "last_loader": "Vanilla",
+  "last_loader_version": "",
+  "java_path": "",
+  "auto_install_java": true,
+  "close_on_launch": false,
+  "custom_resolution": false,
+  "resolution_width": 1280,
+  "resolution_height": 720
+}
